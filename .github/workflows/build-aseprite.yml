@@ -27,6 +27,9 @@ jobs:
     timeout-minutes: 60
 
     steps:
+      - name: Checkout build repo
+        uses: actions/checkout@v4
+
       - name: Checkout Aseprite
         uses: actions/checkout@v4
         with:
