@@ -31,6 +31,51 @@ fontconfig, freetype, harfbuzz). If anything is missing:
 sudo dnf install libX11 libXcursor libXi libXrandr mesa-libGL fontconfig
 ```
 
+## Ibis Paint X workspace
+
+This repo ships an Ibis Paint X-inspired theme and a saved workspace layout in
+`ibis-paint-x/`.
+
+Install both into your Aseprite config:
+
+```bash
+python3 ibis-paint-x/install.py
+```
+
+That adds:
+
+- theme **Ibis Paint X** — light UI, blue accents, slightly larger controls
+- workspace layout **Ibis Paint X** — toolbar left, color panel right,
+  timeline bottom, matching the general mobile layout
+
+Switch between the Ibis and default setups:
+
+- **Layout:** press `Shift+W` (or click the layout button at the top-right) →
+  choose `Ibis Paint X` or `Default`
+- **Theme:** `Edit → Preferences → Theme` → choose `Ibis Paint X` or `Default`
+
+To activate both immediately:
+
+```bash
+python3 ibis-paint-x/install.py --activate
+```
+
+To go back to the default theme + layout:
+
+```bash
+python3 ibis-paint-x/install.py --reset
+```
+
+**Limitations:** Aseprite's workspace layouts only re-dock existing panels. The
+mobile touch UI cannot be reproduced 1:1, and theme and layout are separate
+settings (Aseprite has no combined "mode" switch). The theme reuses the official
+Aseprite theme sheet (CC-BY-4.0) with a recolored palette and does not change
+Aseprite's tool behavior.
+
+New build artifacts also include the theme at
+`data/extensions/ibis-paint-x`, so it appears in Preferences even without
+running the installer.
+
 ## Notes
 
 - Source is built from the official `aseprite/aseprite` repository at the

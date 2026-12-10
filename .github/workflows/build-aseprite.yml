@@ -64,6 +64,11 @@ jobs:
       - name: Build
         run: ninja -C build aseprite
 
+      - name: Bundle Ibis Paint X theme
+        run: |
+          mkdir -p build/bin/data/extensions
+          cp -a ibis-paint-x/extension build/bin/data/extensions/ibis-paint-x
+
       - name: Package binary + data
         run: |
           REF="${{ inputs.ref || 'v1.3.18.6' }}"

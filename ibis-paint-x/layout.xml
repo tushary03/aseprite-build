@@ -1,0 +1,12 @@
+<layout id="ibis_paint_x" name="Ibis Paint X">
+  <statusbar side="bottom"/>
+  <dock>
+    <contextbar side="top"/>
+    <toolbar side="left"/>
+    <colorbar side="right" width="220"/>
+    <dock>
+      <workspace/>
+      <timeline side="bottom" height="200"/>
+    </dock>
+  </dock>
+</layout>

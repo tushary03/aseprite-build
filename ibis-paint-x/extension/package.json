@@ -1,0 +1,17 @@
+{
+  "name": "ibis-paint-x",
+  "displayName": "Ibis Paint X",
+  "description": "A light, blue-accented theme inspired by Ibis Paint X",
+  "version": "1.0",
+  "author": { "name": "Tushar" },
+  "publisher": "tushary03",
+  "license": "CC-BY-4.0",
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      { "id": "ibis-paint-x", "path": ".", "variant": "Light" }
+    ]
+  }
+}
